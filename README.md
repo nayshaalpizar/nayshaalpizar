@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Naysha Alpízar Solís 👋
 
-<!--
-**nayshaalpizar/nayshaalpizar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science Engineering student at Universidad Fidélitas (Heredia, Costa Rica). Expected graduation: April 2028.
+I am looking for **data science internships and junior positions**.
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages:** Python, Java, SQL
+- **Data analysis:** pandas, NumPy, Matplotlib, Seaborn, geopandas
+- **Machine learning:** scikit-learn (Random Forest, K-Means)
+- **Environment:** Google Colab
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **[Resume Score Prediction](https://github.com/nayshaalpizar/resume-score-prediction):** Random Forest model on synthetic resume data, with data leakage detection (R² = 0.75).
+- **[Air Quality K-Means Clustering](https://github.com/nayshaalpizar/air-quality-kmeans-clustering):** exploratory analysis and clustering of air quality sensor data.
+- **[Vimod, NASA Space Apps 2026](https://github.com/nayshaalpizar/vimod-nasa-space-apps):** I harmonized MODIS and VIIRS wildfire data for a web app made by a team of 6.
+
+## Contact
+[LinkedIn](www.linkedin.com/in/naysha-alpízar-solís-8076ba36a)
