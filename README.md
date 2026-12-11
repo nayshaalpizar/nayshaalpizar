@@ -1,6 +1,6 @@
 # Hi, I'm Naysha Alpízar Solís 👋
 
-Data Science Engineering student at Universidad Fidélitas (Heredia, Costa Rica). Expected graduation: April 2028.
+Data Science Engineering student at Universidad Fidélitas. Expected graduation: April 2028.
 I am looking for **data science internships and junior positions**.
 
 ## What I work with
