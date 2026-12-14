@@ -5,7 +5,7 @@ I am looking for **data science internships and junior positions**.
 
 ## What I work with
 - **Languages:** Python, Java, SQL
-- **Data analysis:** pandas, NumPy, Matplotlib, Seaborn, geopandas
+- **Data analysis:** pandas, NumPy, Matplotlib, Seaborn, plotly, scikit-learn, statsmodels, geopandas
 - **Machine learning:** scikit-learn (Random Forest, K-Means)
 - **Environment:** Google Colab, Power BI
 
