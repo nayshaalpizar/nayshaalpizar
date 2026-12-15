@@ -7,7 +7,7 @@ I am looking for **data science internships and junior positions**.
 - **Languages:** Python, Java, SQL
 - **Data analysis:** pandas, NumPy, Matplotlib, Seaborn, plotly, scikit-learn, statsmodels, geopandas
 - **Machine learning:** scikit-learn (Random Forest, K-Means)
-- **Environment:** Google Colab, Power BI
+- **Environment:** Google Colab, Power BI, Excel
 
 ## Featured projects
 - **[Resume Score Prediction](https://github.com/nayshaalpizar/resume-score-prediction):** Random Forest model on synthetic resume data, with data leakage detection (R² = 0.75).
